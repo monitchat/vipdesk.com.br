@@ -117,6 +117,7 @@ const footer = (page) => {
         <ul class="rodape-links">
           <li><a href="${t.paths.privacy}">${t.privacy}</a></li>
           <li><a href="${t.paths.terms}">${t.terms}</a></li>
+          <li><a href="${t.paths.dataDeletion}">${t.dataDeletion}</a></li>
           <li><a href="mailto:${SITE.emails.sales}" data-cta="contact_click" data-cta-local="rodape">${SITE.emails.sales}</a></li>
           <li><a href="mailto:${SITE.emails.support}">${SITE.emails.support}</a></li>
         </ul>

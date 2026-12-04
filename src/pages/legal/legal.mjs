@@ -1,4 +1,4 @@
-// Termos de Uso e Política de Privacidade. O texto jurídico fica em *.body.html e é
+// Termos de Uso, Política de Privacidade e Exclusão de Dados (URL exigida pela Meta no app do Facebook). O texto jurídico fica em *.body.html e é
 // publicado sem alterações de redação; aqui só se monta o invólucro comum do site.
 // As versões em inglês (*.en.body.html) são traduções de conveniência — ver aviso no topo delas.
 import { readFileSync } from 'node:fs';
@@ -26,6 +26,14 @@ const DOCS = {
         'Política de Privacidade e Proteção de Dados do VipDesk, incluindo o tratamento de dados obtidos pelas APIs do Google.',
       h1: 'Política de Privacidade e Proteção de Dados',
     },
+    {
+      key: 'dataDeletion',
+      file: 'data-deletion',
+      title: 'Exclusão de Dados — VipDesk',
+      description:
+        'Como solicitar a exclusão dos seus dados no VipDesk, inclusive os recebidos pelo login do Facebook, Instagram e WhatsApp Business.',
+      h1: 'Exclusão de Dados',
+    },
   ],
   en: [
     {
@@ -44,12 +52,20 @@ const DOCS = {
         'VipDesk Privacy and Data Protection Policy, including how data obtained through Google APIs is handled.',
       h1: 'Privacy and Data Protection Policy',
     },
+    {
+      key: 'dataDeletion',
+      file: 'data-deletion.en',
+      title: 'Data Deletion — VipDesk',
+      description:
+        'How to request the deletion of your data in VipDesk, including data received through Facebook, Instagram and WhatsApp Business login.',
+      h1: 'Data Deletion',
+    },
   ],
 };
 
 export const legalPages = (lang) => {
   const t = ui(lang);
-  const label = { terms: t.terms, privacy: t.privacy };
+  const label = { terms: t.terms, privacy: t.privacy, dataDeletion: t.dataDeletion };
   return DOCS[lang].map((doc) => {
     const path = t.paths[doc.key];
     const crumbs = [

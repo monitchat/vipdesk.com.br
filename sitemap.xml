@@ -54,6 +54,9 @@
     <loc>https://vipdesk.com.br/privacy/</loc>
   </url>
   <url>
+    <loc>https://vipdesk.com.br/data-deletion/</loc>
+  </url>
+  <url>
     <loc>https://vipdesk.com.br/en/</loc>
   </url>
   <url>
@@ -105,5 +108,8 @@
   </url>
   <url>
     <loc>https://vipdesk.com.br/en/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://vipdesk.com.br/en/data-deletion/</loc>
   </url>
 </urlset>
